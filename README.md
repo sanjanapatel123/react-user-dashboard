@@ -1,12 +1,44 @@
-# React + Vite
+🧭 React User Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive User Dashboard built with React 19 + Vite + TailwindCSS + Lucide Icons.
+It features real-time data fetching, beautiful UI components, and smooth navigation between user lists and detailed views.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📊 User Dashboard — View all users with company and contact details
 
-## Expanding the ESLint configuration
+🔍 Search & Filter — Quickly search by name/email or filter by company
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧑‍💼 User Details Page — Displays user info, address, and company profile
+
+💾 Local Storage Memory — Remembers last visited user
+
+🧭 React Router Integration — Smooth navigation using dynamic routes
+
+💅 TailwindCSS Styling — Clean, modern, and responsive UI
+
+⚡ Vite + React 19 — Super-fast dev server and build system
+
+🖥️ Tech Stack
+Category	Tools Used
+Frontend Framework	React 19 (Vite)
+Routing	React Router v7
+State Management	Context API + Hooks
+Styling	TailwindCSS
+Icons	Lucide-React
+Data Fetching	Axios
+Build Tool	Vite
+Linting	ESLint
+
+📦 Installation & Setup
+# 1️⃣ Clone the repository
+git clone https://github.com/<your-username>/react-user-dashboard.git
+
+# 2️⃣ Navigate into the project
+cd react-user-dashboard
+
+# 3️⃣ Install dependencies
+npm install
+
+# 4️⃣ Start the development server
+npm run dev
